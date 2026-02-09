@@ -142,5 +142,12 @@ mvn spring-boot:run
    # Linux/macOS
    ./start.sh
    ```
+   
+4. 命令行运行打包
+```bash
+mvn spring-boot:run 
+mvn clean package
+java -jar xxx.jar
+```
 
 详细配置指南请查看 [MYSQL_SETUP.md](MYSQL_SETUP.md)
